@@ -1,25 +1,36 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>sistema de cadastro de aluno</title>
-    <Link rel="stylesheet" href="style.css">
+    <title>Sistema de Cadastro de Aluno</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <div class = "container">
+    <div class="container">
         <h1>Cadastro De Alunos</h1>
-        <form id = "cadastroFrom">
-            <input type = "text" id="nomeAluno" placeholder="nome aluno" required>
-               <input type = "text" id="nomeAluno" placeholder="idade do aluno" required>
-                  <input type = "text" id="btnSalvar"> cadastrar </button>
+
+        <form id="cadastroForm">
+
+            <input type="text" id="nomeAluno" placeholder="Nome do aluno" required>
+
+             <input type="text" id="CPFAluno" placeholder="CPF do aluno" required>
+
+              <input type="text" id="CGMAluno" placeholder="CGM do aluno" required>
+
+            <input type="text" id="idadeAluno" placeholder="Idade do aluno" required>
+
+            <button type="submit" id="btnSalvar">Cadastrar</button>
         </form>
 
-        <hr> 
+        <hr>
         <h2>Lista De Inscritos</h2>
-        <ul id="listaAlunos">
-        </ul>
-        </div>
-        <script src="scrypt.js"></script>
+        <ul id="listaAlunos"></ul>
+    </div>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
